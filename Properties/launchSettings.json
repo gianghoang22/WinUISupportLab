@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WinUISupportLab (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "WinUISupportLab (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
